@@ -1,0 +1,41 @@
+# Environnement virtuel Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Variables d'environnement et secrets
+.env
+.env.*
+!.env.example
+
+# Dataset MVTec AD (images et masques)
+data/
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tiff
+*.tif
+
+# Documents PDF
+*.pdf
+
+# Résultats et modèles générés
+results/
+*.pt
+*.pth
+*.onnx
+*.pkl
+*.joblib
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Système
+.DS_Store
+Thumbs.db
